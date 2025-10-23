@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="{{NOME_MARCA}} - {{SERVICO_PRINCIPAL}} em {{CIDADE}}. Qualidade, sabor e experiência incomparável.">
+    <meta name="theme-color" content="#0a0e27">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="{{NOME_MARCA}} - {{SERVICO_PRINCIPAL}}">
+    <meta property="og:description" content="Descubra a melhor experiência em {{SERVICO_PRINCIPAL}} em {{CIDADE}}.">
+    <meta property="og:type" content="business.business">
+    <meta property="og:url" content="https://seu-usuario.github.io/empresa-site/">
+    <meta property="og:image" content="https://via.placeholder.com/1200x630?text={{NOME_MARCA}}">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{NOME_MARCA}} - {{SERVICO_PRINCIPAL}}">
+    <meta name="twitter:description" content="Qualidade e sabor em {{CIDADE}}.">
+    <meta name="twitter:image" content="https://via.placeholder.com/1200x630?text={{NOME_MARCA}}">
+    
+    <!-- JSON-LD LocalBusiness -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "{{NOME_MARCA}}",
+        "image": "https://via.placeholder.com/400x300?text={{NOME_MARCA}}",
+        "description": "{{SERVICO_PRINCIPAL}} premium em {{CIDADE}}",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "{{ENDERECO}}",
+            "addressLocality": "{{CIDADE}}",
+            "addressCountry": "BR"
+        },
+        "telephone": "{{WHATSAPP}}",
+        "url": "https://seu-usuario.github.io/empresa-site/",
+        "priceRange": "$$"
+    }
+    </script>
+    
+    <title>{{NOME_MARCA}} - {{SERVICO_PRINCIPAL}} em {{CIDADE}}</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='%23D4AF37'/><text y='65' font-size='50' fill='%230a0e27' text-anchor='middle'>🍷</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Navegação principal">
+        <div class="nav-container">
+            <a href="#home" class="logo" aria-label="Voltar ao topo">{{NOME_MARCA}}</a>
+            <ul class="nav-menu">
+                <li><a href="#cardapio" class="nav-link">Cardápio</a></li>
+                <li><a href="#galeria" class="nav-link">Galeria</a></li>
+                <li><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+                <li><a href="#localizacao" class="nav-link">Localização</a></li>
+                <li><a href="#contato" class="nav-link">Contato</a></li>
+            </ul>
+            <button class="hamburger" aria-label="Menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">{{NOME_MARCA}}</h1>
+            <p class="hero-subtitle">{{SERVICO_PRINCIPAL}} Premium em {{CIDADE}}</p>
+            <a href="#cardapio" class="cta-button" aria-label="Ver cardápio">Ver Cardápio</a>
+        </div>
+    </section>
+
+    <!-- Cardápio Section -->
+    <section id="cardapio" class="section menu">
+        <div class="container">
+            <h2 class="section-title">Nosso Cardápio</h2>
+            <div class="menu-grid">
+                <article class="menu-item">
+                    <div class="item-header">
+                        <h3>Prato Especial #1</h3>
+                        <span class="item-price">R$ 45,00</span>
+                    </div>
+                    <p class="item-description">Descrição deliciosa do prato especial com ingredientes premium e preparação artesanal.</p>
+                    <span class="item-tag">Destaque</span>
+                </article>
+
+                <article class="menu-item">
+                    <div class="item-header">
+                        <h3>Prato Especial #2</h3>
+                        <span class="item-price">R$ 52,00</span>
+                    </div>
+                    <p class="item-description">Combinação perfeita de sabores e texturas que conquistam o paladar mais exigente.</p>
+                    <span class="item-tag">Popular</span>
+                </article>
+
+                <article class="menu-item">
+                    <div class="item-header">
+                        <h3>Prato Especial #3</h3>
+                        <span class="item-price">R$ 48,00</span>
+                    </div>
+                    <p class="item-description">Receita tradicional com toque moderno, preparada com ingredientes selecionados.</p>
+                    <span class="item-tag">Clássico</span>
+                </article>
+
+                <article class="menu-item">
+                    <div class="item-header">
+                        <h3>Prato Especial #4</h3>
+                        <span class="item-price">R$ 55,00</span>
+                    </div>
+                    <p class="item-description">Experiência gastronômica única com apresentação sofisticada e sabor inigualável.</p>
+                    <span class="item-tag">Premium</span>
+                </article>
+
+                <article class="menu-item">
+                    <div class="item-header">
+                        <h3>Prato Especial #5</h3>
+                        <span class="item-price">R$ 42,00</span>
+                    </div>
+                    <p class="item-description">Opção leve e saudável sem abrir mão do sabor e da qualidade dos ingredientes.</p>
+                    <span class="item-tag">Light</span>
+                </article>
+
+                <article class="menu-item">
+                    <div class="item-header">
+                        <h3>Prato Especial #6</h3>
+                        <span class="item-price">R$ 50,00</span>
+                    </div>
+                    <p class="item-description">Criação exclusiva do chef com ingredientes raros e técnicas sofisticadas de preparo.</p>
+                    <span class="item-tag">Exclusivo</span>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeria Section -->
+    <section id="galeria" class="section gallery">
+        <div class="container">
+            <h2 class="section-title">Galeria</h2>
+            <div class="gallery-grid">
+                <figure class="gallery-item">
+                    <img src="https://via.placeholder.com/400x300?text=Prato+1" alt="Prato especial 1">
+                    <figcaption>Prato Especial</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="https://via.placeholder.com/400x300?text=Ambiente+1" alt="Ambiente do estabelecimento">
+                    <figcaption>Ambiente Aconchegante</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="https://via.placeholder.com/400x300?text=Prato+2" alt="Prato especial 2">
+                    <figcaption>Criação do Chef</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="https://via.placeholder.com/400x300?text=Ambiente+2" alt="Ambiente do estabelecimento">
+                    <figcaption>Espaço Elegante</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="https://via.placeholder.com/400x300?text=Prato+3" alt="Prato especial 3">
+                    <figcaption>Prato Premium</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="https://via.placeholder.com/400x300?text=Evento" alt="Evento no estabelecimento">
+                    <figcaption>Eventos Especiais</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="https://via.placeholder.com/400x300?text=Prato+4" alt="Prato especial 4">
+                    <figcaption>Sabor Autêntico</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="https://via.placeholder.com/400x300?text=Ambiente+3" alt="Ambiente do estabelecimento">
+                    <figcaption>Atmosfera Premium</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos Section -->
+    <section id="depoimentos" class="section testimonials">
+        <div class="container">
+            <h2 class="section-title">O Que Nossos Clientes Dizem</h2>
+            <div class="testimonials-grid">
+                <article class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Experiência incrível! A comida é deliciosa e o atendimento é impecável. Voltarei com certeza!"</p>
+                    <p class="testimonial-author">— João Silva</p>
+                </article>
+
+                <article class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Melhor lugar para comer em {{CIDADE}}. Ambiente aconchegante e pratos sensacionais. Recomendo!"</p>
+                    <p class="testimonial-author">— Maria Santos</p>
+                </article>
+
+                <article class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Qualidade premium, preços justos e atendimento de primeira. Perfeito para ocasiões especiais!"</p>
+                    <p class="testimonial-author">— Carlos Oliveira</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Localização Section -->
+    <section id="localizacao" class="section location">
+        <div class="container">
+            <h2 class="section-title">Localização</h2>
+            <div class="location-content">
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.1969329147!2d-46.6560!3d-23.5505!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z{{CIDADE}}!5e0!3m2!1spt-BR!2sbr!4v1234567890" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Localização de {{NOME_MARCA}}"></iframe>
+                </div>
+                <div class="location-info">
+                    <h3>Visite-nos</h3>
+                    <p><strong>Endereço:</strong> {{ENDERECO}}, {{CIDADE}}</p>
+                    <p><strong>Telefone:</strong> <a href="tel:55{{WHATSAPP}}">+55 {{WHATSAPP}}</a></p>
+                    <p><strong>E-mail:</strong> <a href="mailto:{{EMAIL}}">{{EMAIL}}</a></p>
+                    <p><strong>Horário:</strong> Segunda a Domingo, 11:00 - 23:00</p>
+                    <a href="https://wa.me/55{{WHATSAPP}}?text=Olá%20{{NOME_MARCA}},%20gostaria%20de%20fazer%20uma%20reserva" class="cta-button" target="_blank" rel="noopener noreferrer" aria-label="Fazer reserva via WhatsApp">Fazer Reserva</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <div class="contact-content">
+                <form class="contact-form" action="mailto:{{EMAIL}}" method="POST" enctype="text/plain">
+                    <div class="form-group">
+                        <label for="name">Nome</label>
+                        <input type="text" id="name" name="name" required aria-label="Seu nome">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" required aria-label="Seu e-mail">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Telefone</label>
+                        <input type="tel" id="phone" name="phone" aria-label="Seu telefone">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensagem</label>
+                        <textarea id="message" name="message" rows="5" required aria-label="Sua mensagem"></textarea>
+                    </div>
+                    <button type="submit" class="cta-button" aria-label="Enviar mensagem">Enviar Mensagem</button>
+                </form>
+                
+                <div class="contact-methods">
+                    <h3>Outras Formas de Contato</h3>
+                    <a href="https://wa.me/55{{WHATSAPP}}?text=Olá%20{{NOME_MARCA}},%20gostaria%20de%20informações" class="contact-method" target="_blank" rel="noopener noreferrer" aria-label="Enviar mensagem via WhatsApp">
+                        <span class="method-icon">💬</span>
+                        <span>WhatsApp</span>
+                    </a>
+                    <a href="tel:55{{WHATSAPP}}" class="contact-method" aria-label="Ligar">
+                        <span class="method-icon">📞</span>
+                        <span>Telefone</span>
+                    </a>
+                    <a href="mailto:{{EMAIL}}" class="contact-method" aria-label="Enviar e-mail">
+                        <span class="method-icon">✉️</span>
+                        <span>E-mail</span>
+                    </a>
+                    <a href="#" class="contact-method" aria-label="Seguir no Instagram">
+                        <span class="method-icon">📸</span>
+                        <span>Instagram</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 {{NOME_MARCA}}. Todos os direitos reservados.</p>
+            <p>Qualidade, sabor e experiência em {{CIDADE}}.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
